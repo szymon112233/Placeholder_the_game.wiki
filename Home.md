@@ -6,3 +6,4 @@ Todo list:
 * Add game icon
 * Add new maps
 * Add new players
+* Add "blink" to selecting players
